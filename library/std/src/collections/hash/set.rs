@@ -1014,7 +1014,7 @@ where
     ///
     /// - If the set did not previously contain this value, `true` is returned.
     /// - If the set already contained this value, `false` is returned,
-    ///   and the set is not modified: original value is not replaced,
+    ///   and the set is not modified: the original value is not replaced,
     ///   and the value passed as argument is dropped.
     ///
     /// # Examples
